@@ -1,0 +1,20 @@
+{
+  "name": "codex-prism-suite",
+  "interface": {
+    "displayName": "Codex Prism · Project Organizer"
+  },
+  "plugins": [
+    {
+      "name": "project-organizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-organizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

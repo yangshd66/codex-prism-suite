@@ -1,0 +1,12 @@
+{
+  "name": "project-organizer",
+  "version": "0.1.0",
+  "description": "Organize Codex desktop projects into native custom sidebar sections, preserving project folders and chats.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Organizer",
+    "shortDescription": "Codex 原生项目目录分组",
+    "longDescription": "将现有项目整理到可折叠的原生侧栏分组。支持分组 → 项目 → 会话，不修改客户端或工作目录。",
+    "category": "Productivity"
+  }
+}
